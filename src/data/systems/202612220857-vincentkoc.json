@@ -1,0 +1,153 @@
+{
+  "company": {
+    "data": "vincentkoc",
+    "label": "company"
+  },
+  "system": {
+    "data": "Overprint",
+    "label": "system",
+    "url": "https://github.com/vincentkoc/overprint"
+  },
+  "repository": {
+    "data": "GitHub",
+    "label": "repository",
+    "url": "https://github.com/vincentkoc/overprint"
+  },
+  "codeDepth": {
+    "data": "HTML/CSS/TS",
+    "label": "code depth"
+  },
+  "components": {
+    "data": "yes",
+    "label": "components"
+  },
+  "js": {
+    "data": "SolidJS",
+    "label": "JS library/framework"
+  },
+  "ts": {
+    "data": "yes",
+    "label": "typescript"
+  },
+  "webComponents": {
+    "data": "no",
+    "label": "web components"
+  },
+  "tests": {
+    "data": [
+      "node:test",
+      "Playwright"
+    ],
+    "label": "tests"
+  },
+  "linter": {
+    "data": "no",
+    "label": "linter"
+  },
+  "css": {
+    "data": "CSS",
+    "label": "CSS"
+  },
+  "cssInjs": {
+    "data": "no",
+    "label": "CSS in JS"
+  },
+  "designTokens": {
+    "data": "yes",
+    "label": "design tokens"
+  },
+  "bundleManager": {
+    "data": "esbuild",
+    "label": "bundle manager"
+  },
+  "uiKit": {
+    "data": "no",
+    "label": "UI kit"
+  },
+  "brandGuidelines": {
+    "data": "no",
+    "label": "brand guidelines",
+    "url": ""
+  },
+  "colorPalette": {
+    "data": "yes",
+    "label": "color palette",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/docs/spec.md#visual-language"
+  },
+  "colorNaming": {
+    "data": [
+      "specific (e.g. success)",
+      "natural (e.g. green)"
+    ],
+    "label": "color naming"
+  },
+  "contrastAnalysis": {
+    "data": "yes",
+    "label": "contrast analysis",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/tests/contrast.test.js"
+  },
+  "typography": {
+    "data": "yes",
+    "label": "typography",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/docs/spec.md#visual-language"
+  },
+  "icons": {
+    "data": "SVG",
+    "label": "icons",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/src/core.tsx"
+  },
+  "space/Grid": {
+    "data": "yes",
+    "label": "space / grid",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/docs/guide.md#size-and-align-a-view"
+  },
+  "illustrations": {
+    "data": "yes",
+    "label": "illustration",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/docs/previews/showcase.png"
+  },
+  "dataVisualization": {
+    "data": "yes",
+    "label": "data visualization",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/docs/guide.md#explore-the-proof-room"
+  },
+  "animation": {
+    "data": "yes",
+    "label": "animation",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/src/tokens.json"
+  },
+  "voiceTone": {
+    "data": "no",
+    "label": "voice & tone",
+    "url": ""
+  },
+  "accessibilityGuidelines": {
+    "data": "yes",
+    "label": "accessibility guidelines",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/docs/guide.md#screen-reader-walkthrough"
+  },
+  "designPrinciples": {
+    "data": "yes",
+    "label": "design principles",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/docs/spec.md"
+  },
+  "websiteDocumentation": {
+    "data": "no",
+    "label": "documentation website",
+    "url": ""
+  },
+  "codeDocumentation": {
+    "data": "Markdown",
+    "label": "code documentation",
+    "url": "https://github.com/vincentkoc/overprint/blob/main/docs/guide.md"
+  },
+  "storybook": {
+    "data": "no",
+    "label": "storybook",
+    "url": ""
+  },
+  "distribution": {
+    "data": "GitHub",
+    "label": "distribution"
+  }
+}
